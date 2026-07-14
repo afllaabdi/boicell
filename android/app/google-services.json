@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "801902005820",
+    "project_id": "boicell",
+    "storage_bucket": "boicell.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801902005820:android:5c09299c33238141427d39",
+        "android_client_info": {
+          "package_name": "com.boicell.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiiV3P5sozAn_rJ9oJzO7yBCGgaGL6Ys4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801902005820:android:eb3ea4bf3a16a7b5427d39",
+        "android_client_info": {
+          "package_name": "com.example.boicell"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiiV3P5sozAn_rJ9oJzO7yBCGgaGL6Ys4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
